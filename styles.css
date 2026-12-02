@@ -233,3 +233,15 @@ main{position:relative;z-index:1}
 .faq-item summary:focus-visible{outline:2px solid #d4af37;outline-offset:3px}
 @media(max-width:760px){.faq-layout{grid-template-columns:1fr;gap:28px}.faq-intro h2{font-size:43px}.faq-item summary{font-size:13px;padding:18px 4px}}
 @media(prefers-reduced-motion:reduce){.faq-item summary i{transition:none}}
+
+
+/* ATHEER unified subpage navigation and accessibility */
+.skip-link{position:fixed;z-index:200;top:10px;right:10px;padding:10px 16px;background:#d4af37;color:#090806;font-size:12px;transform:translateY(-160%);transition:transform .2s ease}
+.skip-link:focus{transform:translateY(0);outline:2px solid #f3df9e;outline-offset:3px}
+.subpage-nav{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:8px 22px;padding:15px 6%;border-bottom:1px solid rgba(201,164,76,.14);background:rgba(13,12,10,.72)}
+.subpage-nav a{position:relative;padding:5px 0;color:#aaa395;font-size:11px;white-space:nowrap;transition:color .2s ease}
+.subpage-nav a:hover,.subpage-nav a[aria-current="page"]{color:#e0c477}
+.subpage-nav a[aria-current="page"]:after{content:"";position:absolute;right:0;bottom:0;left:0;height:1px;background:#c9a44c}
+.subpage-nav a:focus-visible{outline:2px solid #d4af37;outline-offset:4px}
+@media(max-width:680px){.subpage-nav{justify-content:flex-start;flex-wrap:nowrap;overflow-x:auto;overscroll-behavior-inline:contain;scrollbar-width:thin;padding:12px 6%;gap:20px}.subpage-nav a{font-size:10px}.subpage-nav::-webkit-scrollbar{height:3px}.subpage-nav::-webkit-scrollbar-thumb{background:rgba(201,164,76,.35)}}
+@media(prefers-reduced-motion:reduce){.skip-link,.subpage-nav a{transition:none}}
