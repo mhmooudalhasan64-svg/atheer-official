@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#080808">
+<meta name="description" content="المتجر الرقمي لأثير — تصور مستقبلي لاكتشاف منتجات أثير الرقمية والوصول إلى معلوماتها الرسمية.">
+<title>المتجر الرقمي | أثير ATHEER</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<style>
+.store-page{min-height:100vh;background:radial-gradient(ellipse at 50% 0,rgba(212,175,55,.10),transparent 42%),#080808;color:#f4f1e8}
+.store-main{width:min(1120px,88%);margin:auto;padding:34px 0 90px}
+.store-topline{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-bottom:22px;border-bottom:1px solid rgba(212,175,55,.2)}
+.store-brand{display:flex;align-items:center;gap:12px;color:#f4f1e8;text-decoration:none}
+.store-brand-mark{width:42px;height:34px}
+.store-brand b{display:block;font-size:19px}.store-brand small{display:block;font:9px Manrope;letter-spacing:3px;color:#c9a44c}
+.store-back{color:#d8c58e;text-decoration:none;font-size:12px}
+.store-hero{position:relative;overflow:hidden;padding:clamp(65px,10vw,125px) 0 75px}
+.store-hero:after{content:"AT";position:absolute;left:0;top:10px;font:clamp(140px,26vw,310px) Manrope;font-weight:800;letter-spacing:-.08em;color:rgba(212,175,55,.035);pointer-events:none}
+.store-eyebrow,.store-label{font:9px Manrope;letter-spacing:2.2px;color:#b99c59}
+.store-hero h1{position:relative;z-index:1;max-width:900px;font-size:clamp(48px,8vw,92px);font-weight:500;line-height:1.4;margin:24px 0}
+.store-hero h1 em{font-style:normal;color:#d4af37}
+.store-lead{position:relative;z-index:1;max-width:690px;color:#aaa69b;font-size:clamp(14px,1.7vw,17px);line-height:2.4}
+.store-state{display:inline-flex;align-items:center;gap:9px;margin-top:27px;padding:9px 13px;border:1px solid rgba(212,175,55,.28);color:#d9c68e;font-size:11px}
+.store-state i{width:7px;height:7px;border-radius:50%;background:#d4af37;box-shadow:0 0 12px rgba(212,175,55,.7)}
+.store-intro{display:grid;grid-template-columns:1fr 1fr;gap:55px;padding:43px 0;border-top:1px solid rgba(212,175,55,.18)}
+.store-intro h2,.store-flow h2{font-size:clamp(28px,4vw,43px);font-weight:500;line-height:1.6;margin:13px 0}
+.store-intro p,.store-flow p{color:#aaa69b;font-size:13px;line-height:2.35}
+.store-features{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.store-features article{min-height:145px;padding:18px;border:1px solid rgba(212,175,55,.16);background:linear-gradient(130deg,rgba(255,255,255,.025),transparent)}
+.store-features span{font:9px Manrope;color:#b59b5d;letter-spacing:1px}
+.store-features h3{font-size:15px;font-weight:500;margin:10px 0 6px}
+.store-features p{font-size:10px;line-height:2;margin:0}
+.store-flow{padding:42px 0;border-top:1px solid rgba(212,175,55,.18)}
+.store-flow-inner{max-width:780px}
+.store-flow-list{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:24px}
+.store-flow-list article{padding:18px;border:1px solid rgba(212,175,55,.16)}
+.store-flow-list b{display:block;color:#d4af37;font:11px Manrope;margin-bottom:12px}
+.store-flow-list h3{font-size:14px;font-weight:500;margin:0 0 8px}
+.store-flow-list p{font-size:11px;margin:0}
+.store-notice{margin-top:30px;padding:18px 20px;border-right:2px solid #d4af37;background:rgba(212,175,55,.045);color:#c8c0ad;font-size:11px;line-height:2.2}
+.store-footer{display:flex;justify-content:space-between;gap:20px;padding-top:22px;border-top:1px solid rgba(212,175,55,.18);color:#77736a;font-size:10px}
+@media(max-width:720px){.store-main{width:88%;padding-top:22px}.store-topline{align-items:flex-start}.store-intro{grid-template-columns:1fr;gap:24px}.store-flow-list{grid-template-columns:1fr}.store-features{grid-template-columns:1fr 1fr}.store-footer{flex-direction:column}.store-hero{padding:72px 0 55px}}
+@media(max-width:420px){.store-features{grid-template-columns:1fr}.store-back{font-size:10px}}
+</style>
+</head>
+<body class="store-page">
+<main class="store-main">
+<header class="store-topline">
+<a class="store-brand" href="index.html" aria-label="أثير، الصفحة الرئيسية">
+<svg class="store-brand-mark" viewBox="0 0 240 170" aria-hidden="true"><path d="M120 12 181 48v71l-61 36-61-36V48z" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M120 34v77M99 111l21-77 21 77M99 111h42" fill="none" stroke="#D9B65D" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="120" cy="23" r="5" fill="#E8DFC9"/><path d="M80 132h80" fill="none" stroke="currentColor" opacity=".7"/></svg>
+<span><b>أثير</b><small>ATHEER</small></span></a>
+<a class="store-back" href="index.html#future">العودة إلى آفاق أثير ↗</a>
+</header>
+<section class="store-hero">
+<p class="store-eyebrow">ATHEER / DIGITAL STORE CONCEPT</p>
+<h1>اكتشف ما تحتاجه.<br><em>في مكان واحد.</em></h1>
+<p class="store-lead">نتصور متجراً رقمياً منظماً يتيح للناس اكتشاف منتجات أثير الرقمية، وفهم ما تقدمه، والوصول إلى صفحاتها وإصداراتها الرسمية بسهولة ووضوح.</p>
+<div class="store-state"><i></i> توجه مستقبلي قيد التخطيط</div>
+</section>
+<section class="store-intro">
+<div><span class="store-label">THE IDEA / الفكرة</span><h2>ليس مجرد متجر،<br>بل <span style="color:#d4af37">بوابة للمنتجات.</span></h2><p>الفكرة هي بناء وجهة رقمية موحدة تعرض المنتجات المتاحة فعلياً، وتوضح وظائفها ومتطلبات استخدامها وحالة كل إصدار، من دون إرباك المستخدم أو تقديم وعود غير دقيقة.</p></div>
+<div class="store-features">
+<article><span>01 / DISCOVERY</span><h3>اكتشاف واضح</h3><p>تصنيف المنتجات بحسب المجال والاستخدام.</p></article>
+<article><span>02 / DETAILS</span><h3>معلومات موثوقة</h3><p>شرح المزايا والمتطلبات وحالة التوفر.</p></article>
+<article><span>03 / ACCESS</span><h3>وصول مباشر</h3><p>روابط رسمية للصفحات والتنزيل عند الجاهزية.</p></article>
+<article><span>04 / UPDATES</span><h3>متابعة الإصدارات</h3><p>إظهار التحديثات والتغييرات المهمة للمستخدم.</p></article>
+</div>
+</section>
+<section class="store-flow">
+<div class="store-flow-inner"><span class="store-label">A SIMPLE EXPERIENCE / تجربة مقترحة</span><h2>من الاكتشاف<br>إلى الاستخدام.</h2><p>نريد أن تكون رحلة المستخدم قصيرة ومفهومة، وأن يحصل على المعلومات التي يحتاجها قبل الانتقال إلى المنتج.</p></div>
+<div class="store-flow-list">
+<article><b>01</b><h3>تصفّح المنتجات</h3><p>يستكشف المستخدم المنتجات حسب المجال أو حاجته.</p></article>
+<article><b>02</b><h3>افهم المنتج</h3><p>يقرأ وصفاً واضحاً للمزايا والتوافق وحالة الإطلاق.</p></article>
+<article><b>03</b><h3>انتقل إلى المصدر</h3><p>يصل إلى صفحة المنتج أو التنزيل الرسمي عندما يصبح متاحاً.</p></article>
+</div>
+<div class="store-notice">هذه الصفحة تعرض تصوراً مستقبلياً للمتجر الرقمي. المتجر غير مطلق حالياً، ولا توجد عمليات شراء أو تنزيل أو حسابات مستخدمين متاحة من خلال هذه الصفحة.</div>
+</section>
+<footer class="store-footer"><span>© 2026 ATHEER</span><span>التقنية بذكاء، والحياة ببساطة.</span><a class="store-back" href="index.html">الموقع الرئيسي ↗</a></footer>
+</main>
+</body>
+</html>
