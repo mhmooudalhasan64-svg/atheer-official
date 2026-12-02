@@ -24,7 +24,15 @@ const updateScrollUI=()=>{
   if(progress)progress.style.width=(ratio*100)+"%";
   if(header)header.classList.toggle("scrolled",window.scrollY>30);
 };
-window.addEventListener("scroll",updateScrollUI,{passive:true});
+let scrollFramePending=false;
+window.addEventListener("scroll",()=>{
+  if(scrollFramePending)return;
+  scrollFramePending=true;
+  window.requestAnimationFrame(()=>{
+    updateScrollUI();
+    scrollFramePending=false;
+  });
+},{passive:true});
 updateScrollUI();
 
 const revealTargets=document.querySelectorAll(".section-heading,.about-title,.about-copy,.about-principle,.vision-intro,.direction-card,.domains-heading,.domain-row,.products-intro,.product-showcase,.future-heading,.future-card,.impact-heading,.impact-card,.impact-statement,.method-heading,.method-steps article,.faq-intro,.faq-item,.journey-content");
