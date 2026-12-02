@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#080808">
+<meta name="description" content="مسار MASAR من أثير — منصة تعليمية ذكية قيد التطوير لتنظيم الدراسة ودعم رحلة التعلّم.">
+<meta property="og:title" content="مسار | MASAR — من منظومة أثير">
+<meta property="og:description" content="منصة تعليمية ذكية تساعد الطالب على تنظيم رحلته الدراسية.">
+<title>مسار | MASAR — من منظومة أثير</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<style>
+.masar-page{--m-blue:#79a7f5;--m-blue-soft:#b8d0ff;min-height:100vh;background:radial-gradient(ellipse at 50% 0%,rgba(62,108,190,.15),transparent 42%),#080a10;color:#f4f4f5}
+.masar-header{height:82px;padding:0 7vw;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid rgba(135,169,226,.16);background:rgba(8,10,16,.82);backdrop-filter:blur(18px)}
+.masar-brand{display:flex;align-items:center;gap:12px;color:#fff;text-decoration:none}
+.masar-brand-mark{width:42px;height:42px;border:1px solid rgba(142,178,240,.5);border-radius:13px;display:grid;place-items:center;background:linear-gradient(145deg,#294777,#101d34);color:#eaf1ff;font-size:23px;font-weight:700;box-shadow:0 8px 24px rgba(32,75,145,.22)}
+.masar-brand strong{display:block;font-size:17px}.masar-brand small{display:block;font:9px Manrope;letter-spacing:2px;color:#91acd9;margin-top:2px}
+.masar-back{color:#d8e4fa;text-decoration:none;font-size:12px;border:1px solid rgba(135,169,226,.25);padding:10px 15px;transition:.2s}
+.masar-back:hover{border-color:var(--m-blue);color:#fff}
+.masar-hero{position:relative;overflow:hidden;padding:110px 9vw 95px;display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:55px;min-height:580px}
+.masar-hero:before,.masar-hero:after{content:"";position:absolute;border:1px solid rgba(121,167,245,.1);border-radius:50%;width:520px;height:520px;left:-180px;top:15px;pointer-events:none}
+.masar-hero:after{width:410px;height:410px;left:-125px;top:70px}
+.masar-copy,.masar-emblem{position:relative;z-index:1}
+.masar-eyebrow{font:9px Manrope;letter-spacing:2px;color:#8eaddf}
+.masar-copy h1{font-size:clamp(54px,7vw,88px);line-height:1.25;font-weight:600;margin:22px 0 8px;letter-spacing:-2px}
+.masar-copy h1 span{display:block;font:500 17px Manrope;letter-spacing:5px;color:#91addd;margin-top:12px}
+.masar-subtitle{font-size:20px;color:#c5d6f5;margin:24px 0 12px}
+.masar-copy>p:last-of-type{max-width:580px;color:#a6afc0;font-size:13px;line-height:2.35}
+.masar-state{display:inline-flex;align-items:center;gap:9px;border:1px solid rgba(121,167,245,.27);padding:8px 12px;color:#c3d6f6;font-size:10px;margin-top:22px}
+.masar-state i{width:7px;height:7px;border-radius:50%;background:#83aef5;box-shadow:0 0 12px #83aef5}
+.masar-emblem{width:min(310px,75vw);aspect-ratio:1;margin:auto;display:grid;place-items:center;border:1px solid rgba(121,167,245,.28);border-radius:38px;background:radial-gradient(circle at 30% 20%,rgba(255,255,255,.13),transparent 32%),linear-gradient(145deg,#1d355b,#0d1728 72%);box-shadow:inset 0 1px 0 rgba(255,255,255,.18),0 30px 90px rgba(0,0,0,.4),0 0 80px rgba(67,117,199,.12);transform:rotate(-5deg)}
+.masar-emblem span{font-size:clamp(100px,16vw,160px);font-weight:700;color:#e8f0ff;text-shadow:0 12px 40px rgba(128,169,245,.3);transform:rotate(5deg)}
+.masar-section{padding:80px 9vw;border-top:1px solid rgba(135,169,226,.12)}
+.masar-section-head{max-width:680px;margin-bottom:38px}
+.masar-section-head small{font:9px Manrope;letter-spacing:2px;color:#8eaddf}
+.masar-section-head h2{font-size:clamp(34px,4.6vw,54px);font-weight:500;line-height:1.5;margin:12px 0}
+.masar-section-head h2 em{font-style:normal;color:#9bb9ef}
+.masar-section-head p{color:#a6afc0;font-size:12px;line-height:2.2}
+.masar-feature-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.masar-feature{padding:25px 23px;min-height:220px;border:1px solid rgba(135,169,226,.16);background:linear-gradient(145deg,rgba(255,255,255,.035),rgba(12,18,29,.65))}
+.masar-feature b{font:9px Manrope;letter-spacing:1.5px;color:#8eaddf}
+.masar-feature h3{font-size:18px;font-weight:500;margin:26px 0 9px;color:#e5edfc}
+.masar-feature p{font-size:11px;line-height:2.2;color:#a6afc0;margin:0}
+.masar-flow{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:1px solid rgba(135,169,226,.2);border-bottom:1px solid rgba(135,169,226,.2)}
+.masar-flow article{padding:25px 18px;border-left:1px solid rgba(135,169,226,.14)}
+.masar-flow article:last-child{border-left:0}
+.masar-flow span{font:10px Manrope;color:#82a8e8}
+.masar-flow h3{font-size:15px;font-weight:500;margin:15px 0 7px}
+.masar-flow p{font-size:10px;line-height:2;color:#9da9bc;margin:0}
+.masar-note{padding:22px 24px;border-right:2px solid #85a9e7;background:rgba(75,117,186,.08);color:#b9c9e5;font-size:11px;line-height:2.2;margin-top:35px}
+.masar-footer{padding:28px 9vw;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;border-top:1px solid rgba(135,169,226,.13);color:#828da0;font-size:10px}
+.masar-footer a{color:#b7ccef;text-decoration:none}
+@media(max-width:760px){.masar-header{height:70px;padding:0 6vw}.masar-hero{grid-template-columns:1fr;padding:80px 8vw 65px;gap:45px;text-align:center}.masar-copy h1{font-size:62px}.masar-copy>p:last-of-type{font-size:12px}.masar-emblem{width:210px;border-radius:29px}.masar-emblem span{font-size:112px}.masar-section{padding:65px 8vw}.masar-feature-grid{grid-template-columns:1fr}.masar-feature{min-height:0}.masar-feature h3{margin-top:18px}.masar-flow{grid-template-columns:1fr 1fr}.masar-flow article:nth-child(2){border-left:0}.masar-flow article:nth-child(-n+2){border-bottom:1px solid rgba(135,169,226,.14)}.masar-footer{padding:24px 8vw}}
+@media(prefers-reduced-motion:reduce){.masar-back{transition:none}}
+</style>
+</head>
+<body class="masar-page">
+<header class="masar-header">
+<a class="masar-brand" href="index.html" aria-label="العودة إلى أثير"><span class="masar-brand-mark">م</span><span><strong>مسار</strong><small>MASAR · ATHEER</small></span></a>
+<a class="masar-back" href="index.html#products">العودة إلى أثير ↗</a>
+</header>
+<main>
+<section class="masar-hero">
+<div class="masar-copy">
+<span class="masar-eyebrow">AN ATHEER PRODUCT / EDUCATION</span>
+<h1>مسار<span>MASAR</span></h1>
+<p class="masar-subtitle">منصة تعليمية ذكية متكاملة</p>
+<p>مساحة رقمية نعمل على تطويرها لتساعد الطالب على تنظيم دراسته، ومتابعة تقدّمه، والاستفادة من أدوات تعليمية تجمع بين التخطيط والتعلّم والدعم الذكي.</p>
+<span class="masar-state"><i></i> المنتج قيد التطوير</span>
+</div>
+<div class="masar-emblem" aria-label="رمز مسار"><span>م</span></div>
+</section>
+<section class="masar-section">
+<div class="masar-section-head"><small>THE LEARNING EXPERIENCE</small><h2>رحلة دراسية أكثر<br><em>وضوحاً وتنظيماً.</em></h2><p>نصمم مسار حول احتياجات الطالب اليومية، بحيث تكون أدوات الدراسة في تجربة واحدة مترابطة وسهلة الفهم.</p></div>
+<div class="masar-feature-grid">
+<article class="masar-feature"><b>01 / ORGANIZE</b><h3>تنظيم الدراسة</h3><p>تصور لأدوات تساعد على ترتيب المهام والمواد ومتابعة ما أُنجز وما تبقى.</p></article>
+<article class="masar-feature"><b>02 / FOCUS</b><h3>التركيز وإدارة الوقت</h3><p>نعمل على أدوات جلسات التركيز والاستراحات لمساندة الطالب في إدارة وقت الدراسة.</p></article>
+<article class="masar-feature"><b>03 / LEARN</b><h3>التعلّم من الكتاب</h3><p>توجه لتقديم أدوات مساعدة لفهم المحتوى والتلخيص والتفاعل مع المادة التعليمية.</p></article>
+<article class="masar-feature"><b>04 / ASSIST</b><h3>دليل — المساعد الذكي</h3><p>مساعد تعليمي نعمل على تطويره لدعم الطالب والإجابة عن أسئلته ضمن تجربة مسار.</p></article>
+<article class="masar-feature"><b>05 / TRACK</b><h3>متابعة التقدّم</h3><p>رؤية أوضح للمهام والاختبارات والأهداف الدراسية وما يحتاج إلى متابعة.</p></article>
+<article class="masar-feature"><b>06 / CONTINUE</b><h3>تجربة متصلة</h3><p>نعمل على جعل الأدوات متناسقة وسهلة الوصول خلال رحلة الدراسة.</p></article>
+</div>
+<div class="masar-note">هذه الصفحة تعريفية بمفهوم المنتج واتجاه تطويره. لا تعني أن جميع الخصائص المذكورة أصبحت متاحة أو جاهزة للاستخدام.</div>
+</section>
+<section class="masar-section">
+<div class="masar-section-head"><small>OUR APPROACH</small><h2>نبني التجربة<br><em>خطوةً بخطوة.</em></h2></div>
+<div class="masar-flow">
+<article><span>01</span><h3>نفهم الطالب</h3><p>نحدد احتياجات الدراسة الفعلية والتحديات اليومية.</p></article>
+<article><span>02</span><h3>نرتب الأدوات</h3><p>نصمم وظائف واضحة بدلاً من التعقيد وكثرة الخيارات.</p></article>
+<article><span>03</span><h3>نختبر ونحسّن</h3><p>نراجع الأداء وتجربة الاستخدام قبل اعتماد الإصدارات.</p></article>
+<article><span>04</span><h3>نطلق بمسؤولية</h3><p>نعلن عن المزايا وروابط التحميل عند جاهزيتها.</p></article>
+</div>
+</section>
+</main>
+<footer class="masar-footer"><span>مسار MASAR — أحد منتجات منظومة أثير</span><a href="index.html">ATHEER · التقنية بذكاء، والحياة ببساطة.</a></footer>
+</body>
+</html>
