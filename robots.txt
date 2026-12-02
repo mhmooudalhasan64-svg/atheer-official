@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://atheer-official-git-main-mhm23.vercel.app/sitemap.xml
+Sitemap: https://atheer-official.onrender.com/sitemap.xml
