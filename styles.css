@@ -147,3 +147,33 @@ main{position:relative;z-index:1}
 @media(prefers-reduced-motion:reduce){
   .direction-card,.impact-card,.domain-row{transition:none}
 }
+
+
+/* ATHEER product showcase */
+.products-section{position:relative;background:linear-gradient(155deg,#0b0b0d 0%,#101014 52%,#090909 100%);overflow:hidden}
+.products-section:before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 78% 48%,rgba(55,105,205,.09),transparent 38%);pointer-events:none}
+.products-intro{display:flex;align-items:end;justify-content:space-between;gap:36px;margin-bottom:48px;position:relative;z-index:1}
+.products-intro .overline{margin:0 0 12px}
+.products-intro h2{font-size:clamp(43px,5.1vw,68px);font-weight:500;line-height:1.45;margin:0}
+.products-intro h2 em{font-style:normal;color:var(--gold)}
+.products-intro>p{max-width:390px;color:var(--muted);font-size:13px;line-height:2.2;margin:0 0 8px}
+.product-showcase{position:relative;z-index:1;display:grid;grid-template-columns:.8fr 1.2fr;min-height:360px;border:1px solid rgba(201,164,76,.22);background:linear-gradient(120deg,rgba(255,255,255,.025),rgba(8,8,10,.78));box-shadow:0 25px 70px rgba(0,0,0,.2)}
+.product-identity{min-height:360px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:25px;position:relative;overflow:hidden;border-left:1px solid rgba(201,164,76,.14);background:radial-gradient(circle at 50% 48%,rgba(55,105,205,.17),transparent 48%),linear-gradient(145deg,#101827,#0b0d13)}
+.product-identity:before,.product-identity:after{content:"";position:absolute;width:270px;height:270px;border:1px solid rgba(105,151,232,.16);border-radius:50%}
+.product-identity:after{width:205px;height:205px}
+.product-label,.product-domain{position:relative;z-index:1;font:8px Manrope,Arial;letter-spacing:2px;color:#a8b8d7}
+.masar-symbol{position:relative;z-index:1;width:118px;height:118px;display:grid;place-items:center;border:1px solid rgba(151,183,242,.5);border-radius:32px;background:linear-gradient(145deg,#263f70,#142440 70%);box-shadow:inset 0 1px 0 rgba(255,255,255,.25),0 18px 45px rgba(0,0,0,.4),0 0 45px rgba(73,119,204,.16);transform:rotate(-5deg)}
+.masar-symbol span{font-family:var(--font);font-size:62px;font-weight:700;color:#eaf1ff;transform:rotate(5deg);text-shadow:0 5px 22px rgba(128,169,245,.35)}
+.masar-symbol i{position:absolute;width:10px;height:10px;border-radius:50%;background:#d4af37;top:17px;left:18px;box-shadow:0 0 15px #d4af37}
+.product-description{padding:55px clamp(28px,5vw,68px);display:flex;flex-direction:column;align-items:flex-start;justify-content:center}
+.product-status{display:flex;align-items:center;gap:9px;color:#c5b88f;font-size:10px;border:1px solid rgba(201,164,76,.24);padding:6px 11px}
+.product-status span{width:6px;height:6px;border-radius:50%;background:#d4af37;box-shadow:0 0 10px rgba(212,175,55,.65)}
+.product-description h3{font-size:clamp(43px,5vw,62px);font-weight:600;line-height:1.2;margin:20px 0 5px;color:#f1eee7}
+.product-description h3 small{font:500 13px Manrope,Arial;letter-spacing:4px;color:#8da9df;vertical-align:middle;margin-right:10px}
+.product-tagline{font-size:16px;color:#d8c38b;margin:0 0 15px}
+.product-description>p:not(.product-tagline){max-width:590px;color:#aaa9ad;font-size:12px;line-height:2.25;margin:0}
+.product-capabilities{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.product-capabilities span{font-size:9px;color:#c9d5ed;border:1px solid rgba(129,158,211,.2);background:rgba(70,105,164,.08);padding:6px 10px}
+.product-note{margin-top:22px;color:#817d73;font-size:9px}
+.products-footnote{position:relative;z-index:1;margin:18px 0 0;color:#77736a;font-size:9px}
+@media(max-width:760px){.products-intro{display:block;margin-bottom:32px}.products-intro h2{font-size:45px}.products-intro>p{margin-top:17px;font-size:12px}.product-showcase{grid-template-columns:1fr}.product-identity{min-height:245px;border-left:0;border-bottom:1px solid rgba(201,164,76,.14)}.product-identity:before{width:215px;height:215px}.product-identity:after{width:165px;height:165px}.masar-symbol{width:88px;height:88px;border-radius:25px}.masar-symbol span{font-size:47px}.product-description{padding:30px 24px 34px}.product-description h3{font-size:48px}.product-tagline{font-size:14px}}
