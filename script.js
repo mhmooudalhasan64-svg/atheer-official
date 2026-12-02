@@ -6,14 +6,16 @@ const year=document.getElementById("year");
 if(year) year.textContent=String(new Date().getFullYear());
 
 if(menuButton&&nav){
-  const closeMenu=()=>{nav.classList.remove("open");menuButton.setAttribute("aria-expanded","false");menuButton.setAttribute("aria-label","فتح القائمة")};
+  const closeMenu=({restoreFocus=false}={})=>{nav.classList.remove("open");menuButton.setAttribute("aria-expanded","false");menuButton.setAttribute("aria-label","فتح القائمة");if(restoreFocus)menuButton.focus()};
   menuButton.addEventListener("click",()=>{
     const isOpen=nav.classList.toggle("open");
     menuButton.setAttribute("aria-expanded",String(isOpen));
     menuButton.setAttribute("aria-label",isOpen?"إغلاق القائمة":"فتح القائمة");
+    if(isOpen){const firstLink=nav.querySelector("a");if(firstLink)firstLink.focus()}
   });
-  nav.querySelectorAll("a").forEach(link=>link.addEventListener("click",closeMenu));
-  document.addEventListener("keydown",event=>{if(event.key==="Escape")closeMenu()});
+  nav.querySelectorAll("a").forEach(link=>link.addEventListener("click",()=>closeMenu()));
+  document.addEventListener("keydown",event=>{if(event.key==="Escape"&&nav.classList.contains("open"))closeMenu({restoreFocus:true})});
+  document.addEventListener("pointerdown",event=>{if(nav.classList.contains("open")&&!nav.contains(event.target)&&!menuButton.contains(event.target))closeMenu()});
 }
 
 const updateScrollUI=()=>{
