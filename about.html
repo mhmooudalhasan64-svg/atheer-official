@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#080808">
+<meta name="description" content="تعرّف على أثير ATHEER: رؤيتنا ورسالتنا ومبادئنا ومنهجنا في ابتكار تطبيقات ومنصات رقمية تساعد الحياة اليومية.">
+<meta property="og:title" content="عن أثير | ATHEER">
+<meta property="og:description" content="التقنية بذكاء، والحياة ببساطة.">
+<title>عن أثير | ATHEER — التقنية بذكاء، والحياة ببساطة</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<style>
+.about-page{min-height:100vh;background:radial-gradient(ellipse at 70% 8%,rgba(201,164,76,.12),transparent 35%),#080808;color:#e8dfc9}
+.about-main{width:min(1120px,88%);margin:auto;padding:30px 0 90px}
+.about-top{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-bottom:20px;border-bottom:1px solid rgba(201,164,76,.2)}
+.about-brand{display:flex;align-items:center;gap:12px}.about-brand-mark{width:44px;height:34px;color:#c9a44c}
+.about-brand b{display:block;font-size:19px}.about-brand small{display:block;font:9px Manrope;letter-spacing:3px;color:#c9a44c}
+.about-back{font-size:12px;color:#d8c58e}
+.about-hero{position:relative;padding:clamp(70px,11vw,135px) 0 85px;overflow:hidden}
+.about-hero:after{content:"ATHEER";position:absolute;left:-2%;bottom:-35px;font:clamp(70px,15vw,180px) Manrope;font-weight:800;letter-spacing:-.08em;color:rgba(201,164,76,.035);pointer-events:none}
+.about-eyebrow,.about-label{font:9px Manrope;letter-spacing:2.2px;color:#b99c59}
+.about-hero h1{position:relative;z-index:1;max-width:900px;font-size:clamp(48px,8vw,90px);font-weight:500;line-height:1.45;margin:22px 0}
+.about-hero h1 em,.about-section h2 em{font-style:normal;color:#d4af37}
+.about-lead{position:relative;z-index:1;max-width:720px;color:#aaa69b;font-size:clamp(14px,1.7vw,17px);line-height:2.45}
+.about-statement{display:flex;justify-content:space-between;gap:20px;align-items:center;padding:20px 0;border-top:1px solid rgba(201,164,76,.2);border-bottom:1px solid rgba(201,164,76,.2)}
+.about-statement span{font:9px Manrope;letter-spacing:1.5px;color:#9e8954}
+.about-statement strong{font-size:clamp(17px,2.4vw,25px);font-weight:500}
+.about-section{display:grid;grid-template-columns:.8fr 1.2fr;gap:60px;padding:62px 0;border-bottom:1px solid rgba(201,164,76,.18)}
+.about-section h2{font-size:clamp(30px,4vw,48px);font-weight:500;line-height:1.6;margin:13px 0}
+.about-section p{color:#aaa69b;font-size:13px;line-height:2.4;margin:0 0 14px}
+.about-principles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:24px}
+.about-principles article{padding:20px;border:1px solid rgba(201,164,76,.16);background:linear-gradient(135deg,rgba(255,255,255,.025),transparent)}
+.about-principles span{font:9px Manrope;letter-spacing:1px;color:#b99c59}
+.about-principles h3{font-size:16px;font-weight:500;margin:10px 0}
+.about-principles p{font-size:11px;margin:0}
+.about-process{padding:58px 0;border-bottom:1px solid rgba(201,164,76,.18)}
+.about-process h2{font-size:clamp(30px,4vw,46px);font-weight:500;margin:14px 0}
+.about-process>p{max-width:700px;color:#aaa69b;font-size:13px;line-height:2.4}
+.about-steps{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:28px}
+.about-steps article{padding:20px 16px;border-top:1px solid #8e733c;background:linear-gradient(180deg,rgba(201,164,76,.06),transparent)}
+.about-steps b{font:12px Manrope;color:#d4af37}.about-steps h3{font-size:15px;font-weight:500;margin:13px 0 8px}.about-steps p{font-size:11px;color:#aaa69b;line-height:2.2;margin:0}
+.about-scope{display:grid;grid-template-columns:1fr 1fr;gap:50px;padding:58px 0}
+.about-scope h2{font-size:clamp(27px,3.5vw,40px);font-weight:500;line-height:1.6;margin:12px 0}
+.about-scope p{font-size:12px;color:#aaa69b;line-height:2.4}
+.about-scope ul{padding:0 18px 0 0;color:#c7bead;font-size:12px;line-height:2.5}
+.about-note{padding:18px 20px;border-right:2px solid #c9a44c;background:rgba(201,164,76,.045);font-size:11px;color:#c8c0ad;line-height:2.3}
+.about-footer{display:flex;justify-content:space-between;gap:18px;padding-top:22px;border-top:1px solid rgba(201,164,76,.18);font-size:10px;color:#77736a}
+@media(max-width:720px){.about-main{width:88%;padding-top:20px}.about-section,.about-scope{grid-template-columns:1fr;gap:20px}.about-steps{grid-template-columns:repeat(2,1fr)}.about-statement{align-items:flex-start;flex-direction:column}.about-footer{flex-direction:column}.about-hero{padding:75px 0 65px}}
+@media(max-width:420px){.about-principles,.about-steps{grid-template-columns:1fr}.about-back{font-size:10px}}
+</style>
+</head>
+<body class="about-page">
+<main class="about-main">
+<header class="about-top">
+<a class="about-brand" href="index.html" aria-label="أثير، الصفحة الرئيسية">
+<svg class="about-brand-mark" viewBox="0 0 240 170" aria-hidden="true"><path d="M120 12 181 48v71l-61 36-61-36V48z" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M120 34v77M99 111l21-77 21 77M99 111h42" fill="none" stroke="#D9B65D" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="120" cy="23" r="5" fill="#E8DFC9"/><path d="M80 132h80" fill="none" stroke="currentColor" opacity=".7"/></svg>
+<span><b>أثير</b><small>ATHEER</small></span></a>
+<a class="about-back" href="index.html">العودة إلى الموقع الرئيسي ↗</a>
+</header>
+<section class="about-hero">
+<p class="about-eyebrow">ABOUT ATHEER / OUR IDENTITY</p>
+<h1>نؤمن أن التقنية<br><em>يجب أن تخدم الحياة.</em></h1>
+<p class="about-lead">أثير منظومة تقنية تنطلق من احتياجات الإنسان، وتعمل على ابتكار تطبيقات ومنصات رقمية تجعل المعرفة والإنجاز والمهام اليومية أكثر وضوحاً وسهولة. نرى أن قيمة التقنية لا تقاس بتعقيدها، بل بما تضيفه فعلياً إلى حياة من يستخدمها.</p>
+</section>
+<div class="about-statement"><span>OUR CORE BELIEF</span><strong>الإنسان أولاً، والتقنية وسيلة لتمكينه.</strong><span>ATHEER / 001</span></div>
+<section class="about-section">
+<div><span class="about-label">01 / IDENTITY</span><h2>من نحن؟</h2></div>
+<div><p>أثير اسم لمنظومة تعمل على تصميم وتطوير منتجات رقمية مساعدة. يجمع هذه المنتجات توجه واحد: فهم الحاجة أولاً، ثم اختيار التقنية المناسبة لبناء حل مفهوم وقابل للاستخدام.</p><p>لا نضع التقنية في الواجهة لمجرد إظهارها؛ بل نبحث عن الطريقة التي تجعلها مفيدة، واضحة، وأقرب إلى المستخدم. ولهذا نولي تجربة الاستخدام والموثوقية والتحسين المستمر أهمية أساسية في طريقة عملنا.</p></div>
+</section>
+<section class="about-section">
+<div><span class="about-label">02 / PURPOSE</span><h2>رؤيتنا ورسالتنا</h2></div>
+<div><p><strong style="color:#e8dfc9;font-weight:500">الرؤية:</strong> أن تكون التقنية جزءاً طبيعياً ومفيداً من الحياة اليومية، لا عبئاً إضافياً يحتاج المستخدم إلى التعامل مع تعقيده.</p><p><strong style="color:#e8dfc9;font-weight:500">الرسالة:</strong> ابتكار تطبيقات ومنصات رقمية توظف الأدوات الحديثة، بما فيها الذكاء الاصطناعي عند ملاءمته، لتقديم حلول عملية وتجارب بسيطة ومسؤولة.</p><div class="about-principles">
+<article><span>01 / HUMAN</span><h3>الإنسان في المركز</h3><p>نبدأ من احتياجات المستخدم وسياق استخدامه.</p></article>
+<article><span>02 / CLARITY</span><h3>الوضوح</h3><p>نجعل الوظائف والمعلومات مفهومة دون تعقيد.</p></article>
+<article><span>03 / RESPONSIBILITY</span><h3>المسؤولية</h3><p>نراعي الخصوصية والشفافية وحدود كل منتج.</p></article>
+<article><span>04 / EVOLUTION</span><h3>التطور المستمر</h3><p>نراجع التجربة ونحسنها وفق الحاجة والاختبار.</p></article>
+</div></div>
+</section>
+<section class="about-process">
+<span class="about-label">03 / OUR METHOD</span><h2>كيف نفكر ونعمل؟</h2>
+<p>نتعامل مع تطوير المنتج كمسار يبدأ بالفهم ولا ينتهي عند أول إصدار. كل مرحلة لها غاية واضحة، وكل قرار تقني ينبغي أن يخدم تجربة المستخدم.</p>
+<div class="about-steps">
+<article><b>01</b><h3>الفهم</h3><p>تحديد المشكلة والفئة المستفيدة وسياق الاستخدام.</p></article>
+<article><b>02</b><h3>التصميم</h3><p>ترتيب الوظائف وصياغة تجربة سهلة وواضحة.</p></article>
+<article><b>03</b><h3>التطوير</h3><p>بناء الحل واختبار الوظائف الأساسية قبل الإطلاق.</p></article>
+<article><b>04</b><h3>التحسين</h3><p>متابعة الملاحظات وتطوير الجودة والاستقرار.</p></article>
+</div>
+</section>
+<section class="about-scope">
+<div><span class="about-label">04 / WHAT WE BUILD</span><h2>مجالات نعمل على تطويرها</h2><p>تتجه منتجات أثير إلى مجالات متعددة، وتُعرض كل فكرة بحسب مرحلة تطورها الفعلية.</p></div>
+<div><ul><li>تطبيقات تساعد على تنظيم الحياة والمهام.</li><li>منصات للتعلم والإنتاجية وإدارة المعرفة.</li><li>مساعدات رقمية ذكية عند وجود فائدة واضحة.</li><li>تجارب رقمية متكاملة تسهّل الوصول إلى الأدوات.</li></ul></div>
+</section>
+<div class="about-note">أثير في طور بناء وتطوير منظومتها ومنتجاتها. لا تمثل هذه الصفحة ادعاءً بوجود خدمات أو منتجات مكتملة لم يعلن إطلاقها رسمياً. سنوضح حالة كل منتج وروابطه عند جاهزيته.</div>
+<footer class="about-footer"><span>© 2026 ATHEER</span><span>التقنية بذكاء، والحياة ببساطة.</span><a class="about-back" href="index.html">الموقع الرئيسي ↗</a></footer>
+</main>
+</body>
+</html>
