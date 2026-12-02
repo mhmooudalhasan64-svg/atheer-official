@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://atheer-official-git-main-mhm23.vercel.app/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
-  <url><loc>https://atheer-official-git-main-mhm23.vercel.app/about.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://atheer-official-git-main-mhm23.vercel.app/masar.html</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://atheer-official-git-main-mhm23.vercel.app/academy.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://atheer-official-git-main-mhm23.vercel.app/intelligence.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://atheer-official-git-main-mhm23.vercel.app/store.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://atheer-official-git-main-mhm23.vercel.app/contact.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://atheer-official.onrender.com/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://atheer-official.onrender.com/about.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://atheer-official.onrender.com/masar.html</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://atheer-official.onrender.com/academy.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://atheer-official.onrender.com/intelligence.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://atheer-official.onrender.com/store.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://atheer-official.onrender.com/contact.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
 </urlset>
