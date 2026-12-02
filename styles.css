@@ -177,3 +177,24 @@ main{position:relative;z-index:1}
 .product-note{margin-top:22px;color:#817d73;font-size:9px}
 .products-footnote{position:relative;z-index:1;margin:18px 0 0;color:#77736a;font-size:9px}
 @media(max-width:760px){.products-intro{display:block;margin-bottom:32px}.products-intro h2{font-size:45px}.products-intro>p{margin-top:17px;font-size:12px}.product-showcase{grid-template-columns:1fr}.product-identity{min-height:245px;border-left:0;border-bottom:1px solid rgba(201,164,76,.14)}.product-identity:before{width:215px;height:215px}.product-identity:after{width:165px;height:165px}.masar-symbol{width:88px;height:88px;border-radius:25px}.masar-symbol span{font-size:47px}.product-description{padding:30px 24px 34px}.product-description h3{font-size:48px}.product-tagline{font-size:14px}}
+
+
+/* ATHEER future ecosystem roadmap */
+.future-section{position:relative;overflow:hidden;background:linear-gradient(145deg,#0b0b0d,#11100d 58%,#090909)}
+.future-section:before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 18% 55%,rgba(201,164,76,.07),transparent 40%);pointer-events:none}
+.future-heading{position:relative;z-index:1;display:flex;align-items:end;justify-content:space-between;gap:36px;margin-bottom:48px}
+.future-heading .overline{margin:0 0 12px}
+.future-heading h2{font-size:clamp(43px,5.1vw,68px);font-weight:500;line-height:1.45;margin:0}
+.future-heading h2 em{font-style:normal;color:var(--gold)}
+.future-heading>p{max-width:390px;color:var(--muted);font-size:13px;line-height:2.2;margin:0 0 8px}
+.future-grid{position:relative;z-index:1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}
+.future-card{position:relative;min-height:320px;padding:27px 25px;border:1px solid rgba(201,164,76,.18);background:linear-gradient(150deg,rgba(255,255,255,.025),rgba(7,7,7,.6));transition:transform .3s,border-color .3s,background .3s}
+.future-card:hover{transform:translateY(-6px);border-color:rgba(201,164,76,.45);background:linear-gradient(150deg,rgba(201,164,76,.07),rgba(7,7,7,.7))}
+.future-number{font:8px Manrope,Arial;letter-spacing:1.5px;color:#a28d5b}
+.future-icon{width:58px;height:58px;display:grid;place-items:center;margin-top:35px;border:1px solid rgba(201,164,76,.3);border-radius:18px;background:linear-gradient(145deg,rgba(255,255,255,.1),rgba(201,164,76,.07));box-shadow:inset 0 1px 0 rgba(255,243,196,.2),0 8px 22px rgba(0,0,0,.2)}
+.future-icon svg{width:30px;height:30px;fill:none;stroke:#e2c77e;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.future-card h3{font-size:20px;font-weight:500;margin:21px 0 8px}
+.future-card p{color:var(--muted);font-size:11px;line-height:2.15;margin:0 0 19px}
+.future-status{display:inline-block;padding:5px 9px;border:1px solid rgba(201,164,76,.2);color:#b9a77a;font-size:9px}
+.future-disclaimer{position:relative;z-index:1;margin:20px 0 0;color:#77736a;font-size:9px;line-height:2}
+@media(max-width:760px){.future-heading{display:block;margin-bottom:34px}.future-heading h2{font-size:45px}.future-heading>p{margin-top:17px;font-size:12px}.future-grid{grid-template-columns:1fr}.future-card{min-height:260px;padding:23px}.future-icon{margin-top:25px}.future-card h3{margin-top:18px}}
